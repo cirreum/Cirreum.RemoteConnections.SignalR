@@ -9,9 +9,9 @@
 
 	<ItemGroup>
 		<!-- Cirreum.Contracts (+ Kernel/Result) flow in transitively via Cirreum.Domain. -->
-		<PackageReference Include="Cirreum.Domain" Version="5.1.1" />
+		<PackageReference Include="Cirreum.Domain" Version="5.2.0" />
 
-		<PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="10.0.14" />
+		<PackageReference Include="Microsoft.AspNetCore.SignalR.Client" Version="10.0.15" />
 	</ItemGroup>
 
 	<ItemGroup>
